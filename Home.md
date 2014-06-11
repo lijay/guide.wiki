@@ -1,3 +1,3 @@
 Welcome to the guide wiki!
 
-[[安裝ubuntu]]
+[[Ubuntu安裝php]]
