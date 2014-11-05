@@ -1,3 +1,5 @@
+[修改自 Rocodev 的安裝設定](https://github.com/rocodev/guides/wiki/setup-production-development)
+
 ## Linode 主機安裝與 Capistrano
 
 ### Ubuntu 12.04 + Ruby 2.0.0 with RVM deployment
