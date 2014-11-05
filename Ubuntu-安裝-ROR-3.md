@@ -21,13 +21,7 @@
 
 ### Install Build Tools and Library for Ruby 2.0.0
 
-### `sudo apt-get install build-essential zlib1g-dev libssl-dev libreadline5 libyaml-dev`
-
-### Install ruby-rvm
-
-```
-sudo apt-get install ruby-rvm
-```
+### sudo apt-get install build-essential zlib1g-dev libssl-dev libreadline5 libyaml-dev
 
 ### Create user: apps
 
@@ -48,7 +42,7 @@ sudo su apps
 ### Install ruby
 
 ```
-curl -L https://get.rvm.io | bash -s stable --ruby=2.0.0
+\curl -sSL https://get.rvm.io | bash -s stable --ruby=1.9.3
 source /home/apps/.rvm/scripts/rvm
 ```
 
@@ -112,6 +106,13 @@ rvmsudo OUTPUT
 * `sudo apt-get remove imagemagick`
 * `sudo apt-get install libmagickcore-dev libmagickwand-dev`
 
+```
+cd ~/
+wget ftp://ftp.kddlabs.co.jp/graphics/ImageMagick/ImageMagick-6.8.9-10.tar.gz
+tar zxvf ImageMagick-6.8.9-10.tar.gz
+cd ImageMagick-6.8.9-10.tar.gz
+```
+
 * 下載 ImageMaigck
 * ./configure
 * make
@@ -165,6 +166,14 @@ sudo su apps
 cd ~
 mkdir ~/my_project
 ```
+
+### install  libsqlite3-dev for sqlite3
+
+```
+apt-get install libsqlite3-dev
+```
+
+
 ### set up deploy key for apps 
 
 ```
