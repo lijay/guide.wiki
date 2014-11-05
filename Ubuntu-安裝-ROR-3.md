@@ -24,9 +24,10 @@
 ### `sudo apt-get install build-essential zlib1g-dev libssl-dev libreadline5 libyaml-dev`
 
 ### Install ruby-rvm
-'''
+
+```
 sudo apt-get install ruby-rvm
-'''
+```
 
 ### Create user: apps
 
