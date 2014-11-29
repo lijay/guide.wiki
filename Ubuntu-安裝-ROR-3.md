@@ -124,7 +124,8 @@ cd ImageMagick-6.8.9-10.tar.gz
  LD_LIBRARY_PATH=/usr/local/lib
 ```
 
-
+### 或安裝已編譯版本
+sudo apt-get install imagemagick
 
 ### Install rmagick
 
