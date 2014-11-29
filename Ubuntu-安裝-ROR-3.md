@@ -42,7 +42,7 @@ sudo su apps
 ### Install ruby
 
 ```
-\curl -sSL https://get.rvm.io | bash -s stable --ruby=1.9.3
+\curl -sSL https://get.rvm.io | bash -s stable --ruby=2.1
 source /home/apps/.rvm/scripts/rvm
 ```
 
