@@ -108,7 +108,7 @@ rvmsudo OUTPUT
 
 ```
 cd ~/
-wget ftp://ftp.kddlabs.co.jp/graphics/ImageMagick/ImageMagick-6.8.9-10.tar.gz
+wget http://www.imagemagick.org/download/releases/ImageMagick-6.8.9-10.tar.gz
 tar zxvf ImageMagick-6.8.9-10.tar.gz
 cd ImageMagick-6.8.9-10.tar.gz
 ```
