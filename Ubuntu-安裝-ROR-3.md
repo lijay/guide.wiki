@@ -40,9 +40,11 @@ sudo su apps
 ### Install ruby
 
 ```
+# 匯入簽章
+gpg --keyserver hkp://keys.gnupg.net --recv-keys D39DC0E3
+
 \curl -sSL https://get.rvm.io | bash -s stable --ruby=2.1
-# 無法下載時請使用console 上最後說明的方式匯入憑證
-# ex: gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
+
 source /home/apps/.rvm/scripts/rvm
 ```
 
