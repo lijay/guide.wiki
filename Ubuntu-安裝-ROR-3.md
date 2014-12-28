@@ -103,7 +103,7 @@ rvmsudo OUTPUT
 # Accept defaults for any other questions it asks you
 ```
 
-### Install imagemagick
+### Install imagemagick 手動安裝方式 (有可能造成 gem install rmagick 時出現有不同版本問題， 可跳過這一段，改用安裝編譯過的版本
 
 * `sudo apt-get remove imagemagick`
 * `sudo apt-get install libmagickcore-dev libmagickwand-dev`
