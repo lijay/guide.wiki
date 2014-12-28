@@ -20,18 +20,16 @@
 `sudo dpkg-reconfigure tzdata`
 
 ### Install Build Tools and Library for Ruby 2.0.0
+```
+sudo apt-get install build-essential zlib1g-dev libssl-dev libreadline5 libyaml-dev
+```
 
-### sudo apt-get install build-essential zlib1g-dev libssl-dev libreadline5 libyaml-dev
-
-### Create user: apps
-
+### Create user: apps , make apps have sudo power
 ```
 sudo adduser apps
 sudo passwd apps
-sudo vim /etc/sudoers
+sudo usermod -aG sudo apps
 ```
-
-make apps have sudo power
 
 ## switch to apps
 
