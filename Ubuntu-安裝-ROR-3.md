@@ -123,8 +123,11 @@ cd ImageMagick-6.8.9-10.tar.gz
 然後 vim .bash_profile 加入
 
 ```
- LD_LIBRARY_PATH=/usr/local/lib
+LD_LIBRARY_PATH=/usr/local/lib
+export PATH
 ```
+
+
 
 ### 或安裝已編譯版本
 sudo apt-get install imagemagick
