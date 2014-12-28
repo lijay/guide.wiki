@@ -179,6 +179,11 @@ mkdir ~/my_project
 apt-get install libsqlite3-dev
 ```
 
+### install rails 3.2
+```
+gem install rails --version 3.2.21
+```
+
 
 ### set up deploy key for apps 
 
