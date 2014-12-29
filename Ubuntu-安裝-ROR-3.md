@@ -165,6 +165,11 @@ server {
     }
 ```
 
+#### autostart nginx when system start
+```
+sudo update-rc.d nginx defaults
+```
+
 ### create folder for the project
 
 ```
