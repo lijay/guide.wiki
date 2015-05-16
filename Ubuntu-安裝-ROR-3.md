@@ -1,6 +1,6 @@
 [修改自 Rocodev 的安裝設定](https://github.com/rocodev/guides/wiki/setup-production-development)
 
-[Proxy設定]
+[Proxy設定](Ubuntu-Proxy)
 
 ### Ubuntu 12.04 + Ruby 2.0.0 with RVM deployment
 
