@@ -42,7 +42,10 @@ sudo su apps
 ```
 # 匯入簽章
 gpg --keyserver hkp://keys.gnupg.net --recv-keys D39DC0E3
-* or gpg --keyserver hkp://keys.gnupg.net:80 --recv-keys D39DC0E3  強制使用 80 port (遇到防火牆問題時)
+
+* or gpg --keyserver hkp://keys.gnupg.net:80 --recv-keys D39DC0E3  強制使用 80 port (遇到防火牆問題時) *
+
+* or gpg --keyserver-options http-proxy:proxy.site.com:8080 --keyserver hkp://keys.gnupg.net:80 --recv-keys D39DC0E3   *
 
 \curl -sSL https://get.rvm.io | bash -s stable --ruby=2.1
 
